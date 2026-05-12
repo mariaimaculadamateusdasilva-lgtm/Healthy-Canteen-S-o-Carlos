@@ -1,0 +1,1081 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Business Plan – Healthy Canteen São Carlos</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Nunito:wght@400;600;700;800&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0d2461;
+    --navy-dark: #081540;
+    --green: #3a8c2f;
+    --green-light: #5cb84d;
+    --green-accent: #7ed957;
+    --gold: #f5c842;
+    --white: #ffffff;
+    --off-white: #f4f8f4;
+    --light-gray: #e8f0e8;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Nunito', sans-serif;
+    background: var(--off-white);
+    color: var(--navy-dark);
+    overflow-x: hidden;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    background: rgba(8, 21, 64, 0.92);
+    backdrop-filter: blur(12px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 40px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+  }
+
+  .nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .nav-brand .icon { font-size: 22px; }
+
+  .nav-brand span {
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    font-weight: 900;
+    color: var(--white);
+    letter-spacing: 1px;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+  }
+
+  .nav-links a {
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.65);
+    transition: color 0.2s;
+  }
+
+  .nav-links a:hover { color: var(--green-accent); }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh;
+    background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 55%, #14356b 100%);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 120px 24px 100px;
+    text-align: center;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(ellipse 60% 50% at 80% 20%, rgba(94,184,77,0.18) 0%, transparent 70%),
+      radial-gradient(ellipse 40% 60% at 10% 80%, rgba(58,140,47,0.15) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  /* floating particles */
+  .particle {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+    animation: float linear infinite;
+    opacity: 0.3;
+  }
+  .p1 { width:8px; height:8px; background:var(--green-accent); top:15%; left:12%; animation-duration:7s; }
+  .p2 { width:5px; height:5px; background:var(--gold); top:70%; left:80%; animation-duration:9s; }
+  .p3 { width:10px; height:10px; background:var(--green-light); top:40%; left:92%; animation-duration:11s; }
+  .p4 { width:6px; height:6px; background:var(--white); top:85%; left:20%; animation-duration:8s; }
+  .p5 { width:4px; height:4px; background:var(--gold); top:25%; left:70%; animation-duration:13s; }
+
+  @keyframes float {
+    0%   { transform: translateY(0) rotate(0deg); }
+    50%  { transform: translateY(-30px) rotate(180deg); }
+    100% { transform: translateY(0) rotate(360deg); }
+  }
+
+  .hero-logo {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 36px;
+    animation: fadeDown 0.8s ease both;
+    justify-content: center;
+  }
+
+  .logo-icon {
+    width: 68px; height: 68px;
+    background: var(--white);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 6px 24px rgba(0,0,0,0.35);
+    font-size: 30px;
+    flex-shrink: 0;
+  }
+
+  .logo-text h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 12px;
+    font-weight: 700;
+    color: rgba(255,255,255,0.6);
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    text-align: left;
+  }
+
+  .logo-text h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 900;
+    color: var(--white);
+    line-height: 1;
+    text-align: left;
+  }
+
+  .logo-text p {
+    font-size: 11px;
+    color: var(--green-accent);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-top: 3px;
+    text-align: left;
+  }
+
+  .hero-badge {
+    display: inline-block;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.18);
+    color: var(--green-accent);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    padding: 7px 22px;
+    border-radius: 50px;
+    margin-bottom: 24px;
+    animation: fadeDown 0.9s 0.1s ease both;
+  }
+
+  .hero-title {
+    margin-bottom: 12px;
+    animation: fadeDown 0.9s 0.2s ease both;
+  }
+
+  .hero-title .business {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(56px, 11vw, 104px);
+    font-weight: 900;
+    color: var(--white);
+    line-height: 0.92;
+    text-shadow: 0 8px 32px rgba(0,0,0,0.4);
+    display: block;
+  }
+
+  .hero-title .plan {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(56px, 11vw, 104px);
+    font-weight: 900;
+    color: var(--gold);
+    line-height: 0.92;
+    text-shadow: 0 8px 32px rgba(0,0,0,0.3);
+    display: block;
+  }
+
+  .hero-subtitle-wrap {
+    position: relative;
+    margin: 28px auto 20px;
+    animation: fadeDown 0.9s 0.3s ease both;
+    display: inline-block;
+  }
+
+  .hero-subtitle-wrap::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: var(--navy-dark);
+    border-radius: 10px;
+    transform: rotate(-1.5deg);
+    opacity: 0.65;
+  }
+
+  .hero-subtitle {
+    position: relative;
+    text-align: center;
+    padding: 16px 40px;
+  }
+
+  .hero-subtitle .canteen {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(30px, 6vw, 52px);
+    color: var(--white);
+    display: block;
+    line-height: 1.1;
+  }
+
+  .hero-subtitle .school-name {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(34px, 7vw, 60px);
+    color: var(--green-accent);
+    display: block;
+    line-height: 1.1;
+  }
+
+  .hero-tagline {
+    font-size: 15px;
+    font-weight: 700;
+    color: rgba(255,255,255,0.82);
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    animation: fadeDown 0.9s 0.4s ease both;
+    margin-top: 10px;
+  }
+
+  .tagline-icon {
+    width: 38px; height: 38px;
+    background: var(--green);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    flex-shrink: 0;
+  }
+
+  .hero-slogan {
+    margin-top: 36px;
+    animation: fadeDown 0.9s 0.5s ease both;
+  }
+
+  .hero-slogan span {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(22px, 4vw, 34px);
+    color: var(--white);
+    display: block;
+    line-height: 1.3;
+  }
+
+  .hero-slogan .heart { color: var(--green-accent); }
+
+  .hero-cta {
+    display: inline-flex;
+    gap: 14px;
+    margin-top: 40px;
+    animation: fadeDown 0.9s 0.6s ease both;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .btn-primary {
+    background: linear-gradient(135deg, var(--green), var(--green-light));
+    color: var(--white);
+    border: none;
+    padding: 14px 32px;
+    border-radius: 50px;
+    font-family: 'Nunito', sans-serif;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 6px 20px rgba(58,140,47,0.4);
+  }
+
+  .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 10px 28px rgba(58,140,47,0.5); }
+
+  .btn-outline {
+    background: transparent;
+    color: var(--white);
+    border: 2px solid rgba(255,255,255,0.35);
+    padding: 13px 30px;
+    border-radius: 50px;
+    font-family: 'Nunito', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.2s;
+  }
+
+  .btn-outline:hover { border-color: var(--green-accent); color: var(--green-accent); }
+
+  .hero-wave {
+    position: absolute;
+    bottom: 0; left: 0;
+    width: 100%;
+    line-height: 0;
+  }
+
+  .hero-wave svg { display: block; width: 100%; }
+
+  /* ── STATS STRIP ── */
+  .stats {
+    background: var(--white);
+    padding: 0;
+    border-bottom: 1px solid var(--light-gray);
+  }
+
+  .stats-inner {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 40px 24px;
+    gap: 24px;
+  }
+
+  .stat-item { text-align: center; }
+
+  .stat-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    font-weight: 900;
+    color: var(--green);
+    line-height: 1;
+  }
+
+  .stat-label {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #888;
+    margin-top: 4px;
+  }
+
+  /* ── PILLARS ── */
+  .pillars {
+    background: var(--white);
+    padding: 80px 24px;
+  }
+
+  .section-label {
+    text-align: center;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--green);
+    margin-bottom: 10px;
+  }
+
+  .section-title {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(28px, 5vw, 46px);
+    font-weight: 900;
+    color: var(--navy-dark);
+    margin-bottom: 54px;
+    line-height: 1.2;
+  }
+
+  .section-title span { color: var(--green); }
+
+  .pillars-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 24px;
+    max-width: 920px;
+    margin: 0 auto;
+  }
+
+  .pillar-card {
+    background: var(--off-white);
+    border-radius: 22px;
+    padding: 36px 22px;
+    text-align: center;
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .pillar-card::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--green), var(--green-accent));
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+  }
+
+  .pillar-card:hover {
+    border-color: var(--green-light);
+    transform: translateY(-8px);
+    box-shadow: 0 20px 44px rgba(58,140,47,0.15);
+  }
+
+  .pillar-card:hover::after { transform: scaleX(1); }
+
+  .pillar-icon {
+    width: 74px; height: 74px;
+    border-radius: 50%;
+    border: 3px solid var(--green-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    margin: 0 auto 18px;
+    background: var(--white);
+    transition: background 0.3s, transform 0.3s;
+  }
+
+  .pillar-card:hover .pillar-icon {
+    background: var(--green);
+    transform: scale(1.1);
+  }
+
+  .pillar-card h3 {
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--navy-dark);
+    margin-bottom: 8px;
+  }
+
+  .pillar-card p {
+    font-size: 13px;
+    color: #777;
+    line-height: 1.6;
+  }
+
+  /* ── ABOUT ── */
+  .about {
+    background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 100%);
+    padding: 90px 24px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .about::before {
+    content: '';
+    position: absolute;
+    top: -120px; right: -120px;
+    width: 500px; height: 500px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(94,184,77,0.1) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .about::after {
+    content: '';
+    position: absolute;
+    bottom: -80px; left: -80px;
+    width: 350px; height: 350px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(245,200,66,0.08) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .about-inner {
+    max-width: 820px;
+    margin: 0 auto;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+  }
+
+  .about-inner .section-label { color: var(--green-accent); }
+  .about-inner .section-title { color: var(--white); }
+  .about-inner .section-title span { color: var(--gold); }
+
+  .about-text {
+    color: rgba(255,255,255,0.72);
+    font-size: 17px;
+    line-height: 1.85;
+    margin-bottom: 48px;
+    max-width: 680px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .about-values {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-bottom: 48px;
+  }
+
+  .value-item { text-align: center; }
+
+  .value-item .val-word {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-weight: 900;
+    color: var(--gold);
+    display: block;
+  }
+
+  .value-item .val-desc {
+    font-size: 11px;
+    color: rgba(255,255,255,0.45);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+  }
+
+  .about-dot {
+    color: rgba(255,255,255,0.2);
+    font-size: 30px;
+    line-height: 1;
+    align-self: center;
+  }
+
+  /* ── OVERVIEW ── */
+  .overview {
+    background: var(--off-white);
+    padding: 90px 24px;
+  }
+
+  .overview-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 26px;
+    max-width: 1040px;
+    margin: 0 auto;
+  }
+
+  .ov-card {
+    background: var(--white);
+    border-radius: 22px;
+    padding: 34px 30px;
+    box-shadow: 0 4px 22px rgba(0,0,0,0.06);
+    border-top: 5px solid var(--green);
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+
+  .ov-card:nth-child(2) { border-top-color: var(--navy); }
+  .ov-card:nth-child(3) { border-top-color: var(--gold); }
+
+  .ov-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 44px rgba(0,0,0,0.12);
+  }
+
+  .ov-icon { font-size: 38px; margin-bottom: 18px; }
+
+  .ov-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 900;
+    color: var(--navy-dark);
+    margin-bottom: 10px;
+  }
+
+  .ov-card p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.75;
+  }
+
+  /* ── MISSION ── */
+  .mission {
+    background: var(--white);
+    padding: 90px 24px;
+  }
+
+  .mission-inner {
+    max-width: 820px;
+    margin: 0 auto;
+  }
+
+  .mission-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-top: 0;
+  }
+
+  @media (max-width: 600px) {
+    .mission-grid { grid-template-columns: 1fr; }
+  }
+
+  .mission-box {
+    border-radius: 20px;
+    padding: 36px 30px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .mission-box.dark {
+    background: linear-gradient(135deg, var(--navy-dark), var(--navy));
+    color: var(--white);
+  }
+
+  .mission-box.light {
+    background: var(--off-white);
+    border: 2px solid var(--light-gray);
+  }
+
+  .mission-box h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 900;
+    margin-bottom: 14px;
+  }
+
+  .mission-box.dark h3 { color: var(--gold); }
+  .mission-box.light h3 { color: var(--navy-dark); }
+
+  .mission-box p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .mission-box.dark p { color: rgba(255,255,255,0.7); }
+  .mission-box.light p { color: #666; }
+
+  .mission-box .box-icon {
+    font-size: 40px;
+    margin-bottom: 16px;
+    display: block;
+  }
+
+  /* ── TEAM ── */
+  .team {
+    background: var(--off-white);
+    padding: 90px 24px;
+  }
+
+  .team-cards {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    flex-wrap: wrap;
+    max-width: 720px;
+    margin: 0 auto;
+  }
+
+  .team-card {
+    background: var(--white);
+    border-radius: 24px;
+    padding: 40px 34px;
+    text-align: center;
+    flex: 1;
+    min-width: 250px;
+    max-width: 310px;
+    border: 2px solid var(--light-gray);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .team-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--green), var(--green-accent));
+  }
+
+  .team-card:hover {
+    border-color: var(--green-light);
+    box-shadow: 0 14px 40px rgba(58,140,47,0.13);
+    transform: translateY(-6px);
+  }
+
+  .team-avatar {
+    width: 78px; height: 78px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--navy), var(--navy-dark));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    margin: 0 auto 18px;
+    border: 3px solid var(--green-light);
+  }
+
+  .team-card .role {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--green);
+    margin-bottom: 8px;
+  }
+
+  .team-card .name {
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    font-weight: 900;
+    color: var(--navy-dark);
+    margin-bottom: 6px;
+  }
+
+  .team-card .org {
+    font-size: 13px;
+    color: #999;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--navy-dark);
+    padding: 50px 24px 36px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  footer::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--green), var(--green-accent), var(--gold), var(--green-accent), var(--green));
+  }
+
+  .footer-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    font-weight: 900;
+    color: rgba(255,255,255,0.8);
+    margin-bottom: 6px;
+    letter-spacing: 2px;
+  }
+
+  .footer-motto {
+    font-size: 12px;
+    color: var(--green-accent);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 22px;
+  }
+
+  .footer-slogan {
+    font-family: 'Dancing Script', cursive;
+    font-size: 36px;
+    color: var(--white);
+    margin-bottom: 6px;
+  }
+
+  .footer-slogan .heart { color: var(--green-accent); }
+
+  .footer-divider {
+    width: 60px;
+    height: 2px;
+    background: linear-gradient(90deg, var(--green), var(--green-accent));
+    margin: 22px auto;
+    border-radius: 2px;
+  }
+
+  .footer-copy {
+    font-size: 12px;
+    color: rgba(255,255,255,0.35);
+  }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeDown {
+    from { opacity: 0; transform: translateY(-26px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .fade-up {
+    opacity: 0;
+    transform: translateY(36px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+
+  .fade-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 700px) {
+    nav { padding: 12px 20px; }
+    .nav-links { display: none; }
+    .about-values { flex-direction: column; align-items: center; gap: 20px; }
+    .about-dot { display: none; }
+    .team-card { max-width: 100%; }
+    .stats-inner { gap: 32px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-brand">
+    <span class="icon">📖</span>
+    <span>Colégio São Carlos</span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#pillars">Pillars</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#program">Program</a></li>
+    <li><a href="#team">Team</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="particle p1"></div>
+  <div class="particle p2"></div>
+  <div class="particle p3"></div>
+  <div class="particle p4"></div>
+  <div class="particle p5"></div>
+
+  <div class="hero-logo">
+    <div class="logo-icon">📖</div>
+    <div class="logo-text">
+      <h2>Colégio</h2>
+      <h1>SÃO CARLOS</h1>
+      <p>Wisdom. Love. Service.</p>
+    </div>
+  </div>
+
+  <div class="hero-badge">📋 Business Plan Document</div>
+
+  <div class="hero-title">
+    <span class="business">BUSINESS</span>
+    <span class="plan">PLAN</span>
+  </div>
+
+  <div class="hero-subtitle-wrap">
+    <div class="hero-subtitle">
+      <span class="canteen">Healthy Canteen 🌿</span>
+      <span class="school-name">São Carlos</span>
+    </div>
+  </div>
+
+  <div class="hero-tagline">
+    <div class="tagline-icon">💚</div>
+    <span>Nourishing Bodies. Empowering Minds.</span>
+  </div>
+
+  <div class="hero-slogan">
+    <span>Eat Well,</span>
+    <span>Live Well,</span>
+    <span>Learn Well. <span class="heart">💚</span></span>
+  </div>
+
+  <div class="hero-cta">
+    <a href="#pillars" class="btn-primary">Explore the Plan</a>
+    <a href="#team" class="btn-outline">Meet the Team</a>
+  </div>
+
+  <div class="hero-wave">
+    <svg viewBox="0 0 1440 90" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+      <path d="M0,45 C360,90 1080,0 1440,45 L1440,90 L0,90 Z" fill="#f4f8f4"/>
+    </svg>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="stats-inner">
+    <div class="stat-item fade-up">
+      <div class="stat-number">500+</div>
+      <div class="stat-label">Students Served</div>
+    </div>
+    <div class="stat-item fade-up">
+      <div class="stat-number">4</div>
+      <div class="stat-label">Core Pillars</div>
+    </div>
+    <div class="stat-item fade-up">
+      <div class="stat-number">100%</div>
+      <div class="stat-label">Nutritious Meals</div>
+    </div>
+    <div class="stat-item fade-up">
+      <div class="stat-number">1</div>
+      <div class="stat-label">Shared Vision</div>
+    </div>
+  </div>
+</section>
+
+<!-- PILLARS -->
+<section class="pillars" id="pillars">
+  <p class="section-label fade-up">Core Pillars</p>
+  <h2 class="section-title fade-up">The Foundation of <span>Our Program</span></h2>
+
+  <div class="pillars-grid">
+    <div class="pillar-card fade-up">
+      <div class="pillar-icon">🥗</div>
+      <h3>Healthy Choices</h3>
+      <p>Promoting informed, nutritious food decisions for every student daily.</p>
+    </div>
+    <div class="pillar-card fade-up">
+      <div class="pillar-icon">🍎</div>
+      <h3>Nutritious Food</h3>
+      <p>Offering fresh, balanced meals prepared with the highest hygiene standards.</p>
+    </div>
+    <div class="pillar-card fade-up">
+      <div class="pillar-icon">💞</div>
+      <h3>Well-Being for All</h3>
+      <p>Ensuring every member of our school community thrives physically and mentally.</p>
+    </div>
+    <div class="pillar-card fade-up">
+      <div class="pillar-icon">🌍</div>
+      <h3>Sustainable Future</h3>
+      <p>Operating with eco-friendly practices and supporting local food suppliers.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-inner">
+    <p class="section-label fade-up">About the School</p>
+    <h2 class="section-title fade-up">Colégio <span>São Carlos</span></h2>
+    <p class="about-text fade-up">
+      Colégio São Carlos is a leading educational institution committed to providing a holistic learning environment for its students. The Healthy Canteen program reflects the school's dedication to the health, nutrition, and well-being of the entire school community — students, teachers, and staff alike.
+    </p>
+    <div class="about-values fade-up">
+      <div class="value-item">
+        <span class="val-word">Wisdom</span>
+        <span class="val-desc">Knowledge & Insight</span>
+      </div>
+      <div class="about-dot">·</div>
+      <div class="value-item">
+        <span class="val-word">Love</span>
+        <span class="val-desc">Care & Compassion</span>
+      </div>
+      <div class="about-dot">·</div>
+      <div class="value-item">
+        <span class="val-word">Service</span>
+        <span class="val-desc">Dedication & Action</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OVERVIEW -->
+<section class="overview" id="program">
+  <p class="section-label fade-up">Program Overview</p>
+  <h2 class="section-title fade-up">What We <span>Offer</span></h2>
+
+  <div class="overview-grid">
+    <div class="ov-card fade-up">
+      <div class="ov-icon">🥦</div>
+      <h3>Nutritious Menu</h3>
+      <p>Serving healthy, fresh, and well-balanced meals prepared hygienically to support the optimal growth and development of every student.</p>
+    </div>
+    <div class="ov-card fade-up">
+      <div class="ov-icon">📊</div>
+      <h3>Strategic Business Plan</h3>
+      <p>A structured plan covering market analysis, financial projections, and operational strategies for a sustainable and profitable school canteen.</p>
+    </div>
+    <div class="ov-card fade-up">
+      <div class="ov-icon">🌱</div>
+      <h3>Green Future</h3>
+      <p>Committed to environmentally friendly practices, waste reduction, and the use of locally sourced ingredients that support sustainability.</p>
+    </div>
+  </div>
+</section>
+
+<!-- MISSION & VISION -->
+<section class="mission">
+  <p class="section-label fade-up" style="text-align:center;">Direction</p>
+  <h2 class="section-title fade-up">Mission &amp; <span>Vision</span></h2>
+
+  <div class="mission-inner">
+    <div class="mission-grid">
+      <div class="mission-box dark fade-up">
+        <span class="box-icon">🎯</span>
+        <h3>Our Mission</h3>
+        <p>To provide wholesome, affordable, and nutritious meals that support the academic performance and physical well-being of every student at Colégio São Carlos.</p>
+      </div>
+      <div class="mission-box light fade-up">
+        <span class="box-icon">🌟</span>
+        <h3>Our Vision</h3>
+        <p>To become the leading model of a sustainable, healthy school canteen in the region — where every meal empowers a child to learn, grow, and thrive.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="team" id="team">
+  <p class="section-label fade-up">The People Behind It</p>
+  <h2 class="section-title fade-up">Prepared <span>By</span></h2>
+
+  <div class="team-cards">
+    <div class="team-card fade-up">
+      <div class="team-avatar">👩‍🏫</div>
+      <p class="role">Prepared By</p>
+      <p class="name">Sr. Maria Imaculada, CB.</p>
+      <p class="org">Colégio São Carlos</p>
+    </div>
+    <div class="team-card fade-up">
+      <div class="team-avatar">🎓</div>
+      <p class="role">Lecturer</p>
+      <p class="name">Prof. Noel Scott</p>
+      <p class="org">DIT University</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">COLÉGIO SÃO CARLOS</div>
+  <div class="footer-motto">Wisdom · Love · Service</div>
+  <div class="footer-slogan">Eat Well, Live Well, Learn Well. <span class="heart">💚</span></div>
+  <div class="footer-divider"></div>
+  <p class="footer-copy">Business Plan · Healthy Canteen São Carlos · All Rights Reserved</p>
+</footer>
+
+<script>
+  // Smooth scroll for nav links
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener('click', e => {
+      e.preventDefault();
+      const target = document.querySelector(link.getAttribute('href'));
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+
+  // Intersection Observer – fade-up animations
+  const faders = document.querySelectorAll('.fade-up');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const siblings = [...entry.target.parentElement.querySelectorAll('.fade-up')];
+        const delay = siblings.indexOf(entry.target) * 90;
+        setTimeout(() => entry.target.classList.add('visible'), delay);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+
+  faders.forEach(el => observer.observe(el));
+
+  // Sticky nav shadow
+  window.addEventListener('scroll', () => {
+    const nav = document.querySelector('nav');
+    nav.style.boxShadow = window.scrollY > 10 ? '0 4px 24px rgba(0,0,0,0.25)' : 'none';
+  });
+</script>
+</body>
+</html>
